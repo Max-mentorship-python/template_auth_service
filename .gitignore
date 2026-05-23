@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Alembic generated migrations (оставьте versions/ пустой в репозитории)
+# migrations/versions/*.py
+
+# OS
+.DS_Store
+Thumbs.db
